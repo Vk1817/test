@@ -7,35 +7,45 @@
   <title>Ramayana: Rise of a Legend</title>
 
   <style>
-    html, body {
+    * {
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
       width: 100%;
       height: 100%;
       background: #000;
       overflow: hidden;
     }
 
+    .player {
+      width: 100%;
+      height: 100%;
+    }
+
     iframe {
       display: block;
-      width: 100vw;
-      height: 100vh;
-      border: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
     }
   </style>
 </head>
 
 <body>
 
-  <iframe
-    src="https://playdrive.vip/e/AQA_ZawAAqKnhg"
-    allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-    allowfullscreen
-    scrolling="no"
-    frameborder="0">
-  </iframe>
+  <div class="player">
+    <iframe
+      src="https://playdrive.vip/e/AQA_ZawAAqKnhg"
+      allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+      allowfullscreen
+      scrolling="no">
+    </iframe>
+  </div>
 
-  <!-- Ad Script -->
+  <!-- Advertisement Script -->
   <script data-cfasync="false" src="https://capitalhospitals.org/1/99943d2b6c5f2e859ee8a98ed60253f2"></script>
 
 </body>
